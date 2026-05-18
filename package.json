@@ -1,0 +1,10 @@
+{
+  "name": "satoshi-build",
+  "version": "0.1.0",
+  "private": true,
+  "description": "satoshi.build — a studio building ai-native consumer apps",
+  "scripts": {
+    "dev": "bunx serve . -p 3000",
+    "build": "echo 'static site — no build step'"
+  }
+}
